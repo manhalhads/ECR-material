@@ -16,7 +16,7 @@ Course material for the undergraduate course **Embedded Control for Robotics (EC
 | 17th October 2026 | `Lec15.pdf` | Probabilistic Motion Models |
 | 17th October 2026 | `Lec16.pdf` | Probabilistic Sensor Models |
 | 24th October 2026 | `Lec17+18.pdf` | Grid Maps and Mapping with Known Poses |
-| 7th November 2026 | `Lec19+20.pdf` | Monte Carlo / Markov Localization |
-| 14th November 2026 | `Lec21+22.pdf` | Monte Carlo / Markov Localization |
+| 7th November 2026 | `Lec19+20.pdf` | Kalman Filter |
+| 14th November 2026 | `Lec21+22.pdf` | Particle Filter |
 | 21st November 2026 | *(Class Cancelled)* | Lec 23+24 cancelled |
 | 28th November 2026 | `Lec25+26.pdf` | SLAM (Simultaneous Localization and Mapping) |
