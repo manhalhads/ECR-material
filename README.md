@@ -6,7 +6,7 @@ Course material for the undergraduate course **Embedded Control for Robotics (EC
 
 | Date | File Name | Notes / Topics |
 | :--- | :--- | :--- |
-| 22nd August 2026 | *(Lec 1+2)* | Not listed in current folder view |
+| 22nd August 2026 | *(Lec 1+2)* | Introduction, 3 laws |
 | 29th August – 5th September 2026 | `Lec3+4+5+6.pdf` | Bug Algorithms |
 | 12th September 2026 | `Lec7.pdf` | Proximity Sensors |
 | 12th September 2026 | `Lec8.pdf` | Probabilistic Robotics |
