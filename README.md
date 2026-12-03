@@ -1,6 +1,6 @@
 # ECR-material
 
-Course material for the undergraduate course **Embedded Control for Robotics (ECR)**, taught at the **National University of Computer and Emerging Sciences (FAST-NUCES), Lahore Campus** during the **Fall 2026** semester.
+Course material for the undergraduate course Embedded Control for Robotics (ECR), taught at the National University of Computer and Emerging Sciences (FAST-NUCES), Lahore Campus during the Fall 2026 semester.
 
 ## Lecture Schedule & Files
 
@@ -12,7 +12,7 @@ Course material for the undergraduate course **Embedded Control for Robotics (EC
 | 12th September 2026 | `Lec8.pdf` | Probabilistic Robotics |
 | 26th September 2026 | `Lec9+10.pdf` | Robot Arduino Programming |
 | 3rd October 2026 | `Lec11.pdf` | Obstacle-Avoiding Robot Architecture |
-| 10th October 2026 | `Lec12+13+14.pdf` | Probabilistic Robotics |
+| 3rd – 10th October 2026 | `Lec12+13+14.pdf` | Probabilistic Robotics (starts 3rd Oct with Lec 12) |
 | 17th October 2026 | `Lec15.pdf` | Probabilistic Motion Models |
 | 17th October 2026 | `Lec16.pdf` | Probabilistic Sensor Models |
 | 24th October 2026 | `Lec17+18.pdf` | Grid Maps and Mapping with Known Poses |
