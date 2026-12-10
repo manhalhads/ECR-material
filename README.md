@@ -4,7 +4,7 @@ Course material for the undergraduate course Embedded Control for Robotics (ECR)
 
 ## Lecture Schedule & Files
 
-Lecture No.| Date | File Name | Notes / Topics |
+| Lecture No.| Date | File Name | Notes / Topics |
 | :--- | :--- | :--- |
 | 1 + 2 | 22nd August 2026 | *(Lec 1+2)* | Introduction, 3 laws |
 | 3 + 4 | 29th August – 5th September 2026 | `Lec3+4+5+6.pdf` | Bug Algorithms |
