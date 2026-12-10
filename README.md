@@ -20,3 +20,4 @@ Course material for the undergraduate course Embedded Control for Robotics (ECR)
 | 14th November 2026 | `Lec21+22.pdf` | Particle Filter |
 | 21st November 2026 | *(Class Cancelled)* | Lec 23+24 cancelled |
 | 28th November 2026 | `Lec25+26.pdf` | SLAM (Simultaneous Localization and Mapping) |
+| 5th December 2026 | `Lec27+28.pdf` | Multi Agent Sytsms Robot (Not present in repo)|
