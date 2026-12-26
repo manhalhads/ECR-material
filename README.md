@@ -19,5 +19,5 @@ Course material for the undergraduate course Embedded Control for Robotics (ECR)
 | 19 + 20 | 7th November 2026 | `Lec19+20.pdf` | Kalman Filter |
 | 21 + 22 | 14th November 2026 | `Lec21+22.pdf` | Particle Filter |
 | 23 + 24 | 21st November 2026 | *(Class Cancelled)* | Lec 23+24 cancelled |
-| 25 + 26 | 28th November 2026 | `Lec25+26.pdf` | SLAM (Simultaneous Localization and Mapping) |
-| 27 + 28 | 5th December 2026 | `Lec27+28.pdf` | Multi Agent Systems (Not present in repo)|
+| 25 + 26 | 28th November 2026 | `Lec25+26.pdf`, `coversational_ai.pdf` | SLAM (Simultaneous Localization and Mapping), Conversational AI |
+| 27 + 28 | 5th December 2026 | `multi_agent.pdf` | Multi Agent Systems |
